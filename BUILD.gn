@@ -1,0 +1,14 @@
+static_library("Player-BD") {
+    sources = [
+        "Player-BD.c", 
+        "oled_ssd1306.c", 
+    ]
+    include_dirs = [
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//applications/sample/wifi-iot/app/easy_wifi/src",
+        "//foundation/communication/wifi_lite/interfaces/wifiservice",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include",
+    ]
+}
